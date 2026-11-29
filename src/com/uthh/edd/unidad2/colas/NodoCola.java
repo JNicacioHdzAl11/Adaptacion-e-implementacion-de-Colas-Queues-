@@ -41,29 +41,38 @@ public class NodoCola {
         siguiente = sig;
         
     }
+    
     /**
-     * @return the dato
+     * Obtiene el dato almacenado en el nodo.
+     *
+     * @return Dato entero del nodo.
      */
     public int getDato() {
         return dato;
     }
 
     /**
-     * @param dato the dato to set
+     * Modifica el dato almacenado en el nodo.
+     *
+     * @param dato Nuevo valor que se guardará en el nodo.
      */
     public void setDato(int dato) {
         this.dato = dato;
     }
 
     /**
-     * @return the siguiente
+     * Obtiene la referencia al siguiente nodo.
+     *
+     * @return Siguiente nodo de la cola.
      */
     public NodoCola getSiguiente() {
         return siguiente;
     }
 
     /**
-     * @param siguiente the siguiente to set
+     * Modifica la referencia al siguiente nodo.
+     *
+     * @param siguiente Nodo que quedará conectado después del actual.
      */
     public void setSiguiente(NodoCola siguiente) {
         this.siguiente = siguiente;
